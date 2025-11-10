@@ -1,0 +1,112 @@
+id,valid_json,has_required_fields,missing_fields,prompt_text,prompt_duplicate,topic_present,explanation_present,difficulty,difficulty_ok,code_present,code_len,manim_import,has_comments,code_syntax_ok,code_syntax_info,has_scene_subclass,class_names,class_name_conflicts,class_name_style_ok
+1,True,True,,Create a circle and fade it out.,False,True,True,1,True,True,158,True,False,True,OK,True,CreateCircle,,yes
+2,True,True,,Draw a red square appearing from the left side.,False,True,True,1,True,True,252,True,False,True,OK,True,RedSquareFromLeft,,yes
+3,True,True,,Animate a triangle moving diagonally across the screen.,False,True,True,1,True,True,262,True,False,True,OK,True,TriangleDiagonalMove,,yes
+4,True,True,,Show a line segment being drawn between two dots.,False,True,True,1,True,True,283,True,False,True,OK,True,LineBetweenDots,,yes
+5,True,True,,Transform a circle into a square smoothly.,False,True,True,1,True,True,256,True,False,True,OK,True,TransformCircleToSquare,,yes
+6,True,True,,Rotate a red triangle by 90 degrees clockwise.,False,True,True,1,True,True,218,True,False,True,OK,True,RotateTriangle,,yes
+7,True,True,,Display three circles of different colors aligned horizontally.,False,True,True,1,True,True,302,True,False,True,OK,True,ThreeCircles,,yes
+8,True,True,,Create a yellow polygon and scale it up gradually.,False,True,True,1,True,True,228,True,False,True,OK,True,GrowingPolygon,,yes
+9,True,True,,Animate a red dot following a circular path.,False,True,True,2,True,True,295,True,False,True,OK,True,DotMovingInCircle,,yes
+10,True,True,,Show a rectangle morphing into an ellipse.,False,True,True,1,True,True,280,True,False,True,OK,True,RectangleToEllipse,,yes
+11,True,True,,Create text 'Hello Manim!' and fade it in at the top.,False,True,True,1,True,True,184,True,False,True,OK,True,HelloManim,,yes
+12,True,True,,Move a blue square from left to right while changing its color to red.,False,True,True,2,True,True,247,True,False,True,OK,True,MovingColorSquare,,yes
+13,True,True,,Display a yellow triangle that bounces up and down.,False,True,True,2,True,True,325,True,False,True,OK,True,BouncingTriangle,,yes
+14,True,True,,Draw two overlapping circles and change their opacity.,False,True,True,2,True,True,373,True,False,True,OK,True,OverlappingCircles,,yes
+15,True,True,,Create a growing spiral using dots.,False,True,True,3,True,True,422,True,False,True,OK,True,GrowingSpiral,,yes
+16,True,True,,Animate a polygon rotating around its center.,False,True,True,2,True,True,244,True,False,True,OK,True,RotatingPolygon,,yes
+17,True,True,,"Show a line being drawn, then duplicated and rotated.",False,True,True,2,True,True,286,True,False,True,OK,True,LineDuplicateRotate,,yes
+18,True,True,,Animate a group of shapes entering from different directions.,False,True,True,2,True,True,411,True,False,True,OK,True,GroupShapesEnter,,yes
+19,True,True,,Display a square that shrinks and disappears.,False,True,True,2,True,True,264,True,False,True,OK,True,ShrinkingSquare,,yes
+20,True,True,,Create a yellow circle that moves along a sine wave path from x = 0 to 4π.,False,True,True,2,True,True,587,True,False,True,OK,True,CircleSinePath,,yes
+21,True,True,,Animate a dot moving along the graph y = sin(x) from x=0 to x=4π.,False,True,True,2,True,True,624,True,False,True,OK,True,SineGraph,,yes
+22,True,True,,Animate a dot moving along the graph y = cos(x) from x=0 to x=4π.,False,True,True,2,True,True,625,True,False,True,OK,True,CosineGraph,,yes
+23,True,True,,Animate a dot moving along the graph y = tan(x) across its principal interval.,False,True,True,3,True,True,658,True,False,True,OK,True,TangentGraph,,yes
+24,True,True,,Animate a dot moving along the graph y = cot(x) across a safe interval avoiding asymptotes.,False,True,True,3,True,True,659,True,False,True,OK,True,CotangentGraph,,yes
+25,True,True,,Animate a dot moving along the graph y = sec(x) on a safe interval avoiding vertical asymptotes.,False,True,True,3,True,True,674,True,False,True,OK,True,SecantGraph,,yes
+26,True,True,,Animate a dot moving along the graph y = csc(x) across a safe interval avoiding singularities.,False,True,True,3,True,True,656,True,False,True,OK,True,CosecantGraph,,yes
+27,True,True,,Animate a dot moving along the graph y = 2*sin(x) from x=0 to x=4π to show amplitude 2.,False,True,True,2,True,True,636,True,False,True,OK,True,SineAmplitude,,yes
+28,True,True,,Animate a dot moving along the graph y = sin(2x) from x=0 to x=4π to show frequency doubling.,False,True,True,2,True,True,634,True,False,True,OK,True,SineFrequency,,yes
+29,True,True,,Animate a dot moving along the graph y = sin(x - π/4) to show a phase shift of π/4.,False,True,True,2,True,True,653,True,False,True,OK,True,SinePhaseShift,,yes
+30,True,True,,Animate a dot moving along the graph y = sin(x) + 1 to show a vertical shift upward by 1.,False,True,True,2,True,True,640,True,False,True,OK,True,SineVerticalShift,,yes
+31,True,True,,Animate a dot moving along the graph y = sin(x) + 0.5*sin(2x) to show interference / combined waves.,False,True,True,3,True,True,669,True,False,True,OK,True,SumOfSines,,yes
+32,True,True,,Animate two dots moving along y = sin(x) and y = cos(x) simultaneously to compare sine and cosine.,False,True,True,3,True,True,981,True,False,True,OK,True,SineCosineComparison,,yes
+33,True,True,,"Draw a right triangle with sides labeled a, b, c.",False,True,True,2,True,True,542,True,False,True,OK,True,RightTriangle,,yes
+34,True,True,,Show the Pythagorean theorem visually using squares built exactly outward on each side of a right triangle.,False,True,True,3,True,True,1082,True,False,True,OK,True,PythagorasVisual,,yes
+35,True,True,,Plot the line y = 2x + 1 on coordinate axes and label it.,False,True,True,1,True,True,374,True,False,True,OK,True,PlotLine,,yes
+36,True,True,,Animate the intersection point of two lines y = x + 1 and y = -x + 1 on coordinate axes.,False,True,True,2,True,True,628,True,False,True,OK,True,LineIntersection,,yes
+37,True,True,,Plot the parabola y = x^2 - 2x - 3 on coordinate axes and mark its vertex.,False,True,True,2,True,True,578,True,False,True,OK,True,PlotParabola,,yes
+38,True,True,,Visualize the slope of a line y = 0.5x + 1 as rise over run using arrows and labels.,False,True,True,2,True,True,951,True,False,True,OK,True,VisualizeSlope,,yes
+39,True,True,,"Display coordinate axes with grid lines, number markings, and axis labels.",False,True,True,1,True,True,536,True,False,True,OK,True,CoordinateAxesWithGrid,,yes
+40,True,True,,Draw a circle centered at the origin with radius 2 and label its equation.,False,True,True,1,True,True,374,True,False,True,OK,True,CircleAtOrigin,,yes
+41,True,True,,Show tangent and normal lines to the curve y = sin(x) at x = π/4.,False,True,True,3,True,True,1040,True,False,True,OK,True,TangentNormalToSine,,yes
+42,True,True,,"Plot y = e^x on coordinate axes and label the point (0,1).",False,True,True,2,True,True,597,True,False,True,OK,True,ExponentialPlot,,yes
+43,True,True,,Display sine and cosine waves on the same axes and label them,False,True,True,2,True,True,648,True,False,True,OK,True,LabelledSineCosineComparison,,yes
+44,True,True,,Show the reflection of a point across the x-axis with connecting dashed line and labels.,False,True,True,2,True,True,759,True,False,True,OK,True,ReflectionAcrossXAxis,,yes
+45,True,True,,Visualize a vector and its x and y components using arrows and labels.,False,True,True,2,True,True,897,True,False,True,OK,True,VectorDecomposition,,yes
+46,True,True,,"Show a regular polygon (e.g., hexagon) inscribed inside a circle with a proper descriptive title.",False,True,True,2,True,True,742,True,False,True,OK,True,InscribedPolygon,,yes
+47,True,True,,Animate two circles intersecting and visually show their overlapping region.,False,True,True,2,True,True,437,True,False,True,OK,True,IntersectingCircles,,yes
+48,True,True,,Plot y = |x| (absolute value function) on coordinate axes and mark the vertex at the origin.,False,True,True,2,True,True,488,True,False,True,OK,True,AbsoluteValuePlot,,yes
+49,True,True,,"Display a coordinate transformation (x, y) → (x + 2, y − 1) with an arrow showing the movement of a point.",False,True,True,2,True,True,807,True,False,True,OK,True,CoordinateTransformation,,yes
+50,True,True,,Show how to find the midpoint of a line segment with coordinates and formula.,False,True,True,2,True,True,919,True,False,True,OK,True,MidpointOfLine,,yes
+51,True,True,,"Visualize rotation of a triangle around the origin by 90 degrees, keeping the origin label slightly below and to the right of the center point.",False,True,True,2,True,True,687,True,False,True,OK,True,TriangleRotation,,yes
+52,True,True,,"Plot y = log(x) (natural log) on coordinate axes, mark the point (1,0), and draw the vertical asymptote at x=0.1.",False,True,True,2,True,True,650,True,False,True,OK,True,LogPlot,,yes
+53,True,True,,"Fade in a title, move it to the top, draw a circle, then fade out the circle and the title.",False,True,True,1,True,True,422,True,False,True,OK,True,FadeTitleCircle,,yes
+54,True,True,,"Transform a square into a circle smoothly, then fade it out.",False,True,True,1,True,True,355,True,False,True,OK,True,SquareToCircle,,yes
+55,True,True,,Create two text objects that cross-fade between each other using Transform.,False,True,True,1,True,True,346,True,False,True,OK,True,CrossFadeText,,yes
+56,True,True,,Animate multiple shapes entering from different directions and then fading out together.,False,True,True,2,True,True,523,True,False,True,OK,True,ShapesFromDifferentDirections,,yes
+57,True,True,,Show three objects appearing one after another with slight delays between each appearance.,False,True,True,1,True,True,463,True,False,True,OK,True,SequentialAppear,,yes
+58,True,True,,Zoom into a specific shape to emphasize it and then zoom out to the full view.,False,True,True,3,True,True,489,True,False,True,OK,True,CameraZoom,,yes
+59,True,True,,Display text and animate an underline drawing itself beneath the text.,False,True,True,1,True,True,364,True,False,True,OK,True,UnderlineText,,yes
+60,True,True,,Transform a text label into a mathematical formula smoothly.,False,True,True,2,True,True,345,True,False,True,OK,True,TextToFormula,,yes
+61,True,True,,Group multiple shapes together and move them as a single unit.,False,True,True,2,True,True,439,True,False,True,OK,True,GroupedShapes,,yes
+62,True,True,,Animate a shape splitting into two colored halves.,False,True,True,2,True,True,528,True,False,True,OK,True,SplitShape,,yes
+63,True,True,,Animate two scenes blending smoothly using a dissolve-like transition between text elements.,False,True,True,2,True,True,365,True,False,True,OK,True,SceneDissolve,,yes
+64,True,True,,Animate a group of shapes rotating together around the origin.,False,True,True,2,True,True,457,True,False,True,OK,True,GroupRotation,,yes
+65,True,True,,Show one shape being replaced by another using a smooth transition.,False,True,True,2,True,True,368,True,False,True,OK,True,ShapeReplacement,,yes
+66,True,True,,Use Write() to gradually reveal a mathematical formula line by line.,False,True,True,1,True,True,227,True,False,True,OK,True,WriteFormula,,yes
+67,True,True,,Demonstrate object hierarchy where submobjects move together with the parent group.,False,True,True,2,True,True,525,True,False,True,OK,True,SubmobjectHierarchy,,yes
+68,True,True,,Show text entering with a background fade-in effect for emphasis.,False,True,True,2,True,True,370,True,False,True,OK,True,TextWithBackground,,yes
+69,True,True,,Animate a title dropping in from the top of the screen and then fading out.,False,True,True,1,True,True,277,True,False,True,OK,True,TitleDrop,,yes
+70,True,True,,Morph a circle into a logo-like custom shape built using polygons and circles.,False,True,True,3,True,True,521,True,False,True,OK,True,MorphToLogo,,yes
+71,True,True,,"Combine rotation, scaling, and fading: create a group of shapes, rotate and scale them in sequence, then fade out.",False,True,True,3,True,True,592,True,False,True,OK,True,CompositeTransforms,,yes
+72,True,True,,Plot a simple linear function y = 2x + 1.,False,True,True,1,True,True,232,True,False,True,OK,True,LinearFunction,,yes
+73,True,True,,Plot a quadratic function y = x^2 with labels.,False,True,True,1,True,True,303,True,False,True,OK,True,QuadraticPlot,,yes
+74,True,True,,Plot a sine function y = sin(x).,False,True,True,1,True,True,252,True,False,True,OK,True,SineWave,,yes
+75,True,True,,Visualize intersection of y = x and y = -x + 2.,False,True,True,2,True,True,467,True,False,True,OK,True,Intersection,,yes
+76,True,True,,Plot an exponential function y = e^x showing exponential growth.,False,True,True,1,True,True,331,True,False,True,OK,True,ExponentialGrowth,,yes
+77,True,True,,Show a tangent line moving along y = x^2.,False,True,True,3,True,True,883,True,False,True,OK,True,MovingTangent,,yes
+78,True,True,,Show transformation from y = x^2 to y = x^3.,False,True,True,2,True,True,603,True,False,True,OK,True,FunctionMorph,,yes
+79,True,True,,Plot sine and cosine functions together to show their phase difference.,False,True,True,1,True,True,623,True,False,True,OK,True,SinCos,,yes
+80,True,True,,Plot the absolute value function y = |x|.,False,True,True,1,True,True,398,True,False,True,OK,True,AbsoluteValue,,yes
+81,True,True,,Plot the logarithmic function y = log(x).,False,True,True,1,True,True,438,True,False,True,OK,True,Logarithmic,,yes
+82,True,True,,Show roots of the quadratic equation y = x^2 - 4.,False,True,True,2,True,True,741,True,False,True,OK,True,QuadraticRoots,,yes
+83,True,True,,Plot a parametric circle using x = cos(t) and y = sin(t).,False,True,True,2,True,True,507,True,False,True,OK,True,ParametricCircle,,yes
+84,True,True,,Plot a damping sine wave y = e^(-0.2x) * sin(x).,False,True,True,2,True,True,470,True,False,True,OK,True,DampingSine,,yes
+85,True,True,,Plot y = x^2 and its derivative y = 2x together.,False,True,True,3,True,True,585,True,False,True,OK,True,Derivative,,yes
+86,True,True,,Plot a piecewise function y = x if x < 0 else y = x^2.,False,True,True,3,True,True,643,True,False,True,OK,True,Piecewise,,yes
+87,True,True,,Plot the absolute sine function y = |sin(x)|.,False,True,True,1,True,True,446,True,False,True,OK,True,AbsSine,,yes
+88,True,True,,Plot the reciprocal function y = 1/x with asymptotes.,False,True,True,3,True,True,733,True,False,True,OK,True,Reciprocal,,yes
+89,True,True,,Plot the combined trigonometric function y = sin(x) + cos(x).,False,True,True,2,True,True,463,True,False,True,OK,True,CombinedTrig,,yes
+90,True,True,,Plot the floor step function y = floor(x) with a clearly positioned label.,False,True,True,3,True,True,532,True,False,True,OK,True,StepFunction,,yes
+91,True,True,,Probability basics — animate a coin flipping to show heads and tails alternately.,False,True,True,1,True,True,752,True,False,True,OK,True,CoinFlipSimulation,,yes
+92,True,True,,Descriptive statistics — animate a simple bar chart showing values as bars with labels.,False,True,True,1,True,True,985,True,False,True,OK,True,BarChartAnimation,,yes
+93,True,True,,Linear algebra essentials — visualize vector addition using arrows and labels.,False,True,True,2,True,True,990,True,False,True,OK,True,VectorAddition,,yes
+94,True,True,,Data preprocessing — animate a set of points being scaled and recolored to represent transformation steps.,False,True,True,1,True,True,743,True,False,True,OK,True,DataPreprocessing,,yes
+95,True,True,,Supervised vs Unsupervised — demonstrate the transition from labeled to unlabeled data clusters.,False,True,True,2,True,True,1679,True,False,True,OK,True,SupervisedVsUnsupervised,,yes
+96,True,True,,Simple regression — plot scatter points and compute & draw the least-squares fitted line (y = ax + b) with equation label.,False,True,True,2,True,True,972,True,False,True,OK,True,SimpleLinearRegression,,yes
+97,True,True,,Basic classification — show two colored clusters separated by a vertical decision boundary.,False,True,True,1,True,True,1012,True,False,True,OK,True,BasicClassification,,yes
+98,True,True,,"Model evaluation basics — visualize a confusion matrix and explain TP, FP, FN, and TN with labeled cells and axes.",False,True,True,2,True,True,2332,True,False,True,OK,True,ConfusionMatrixExplained,,yes
+99,True,True,,Regularization — visualize regularization in weight space (L1 vs L2) using constraint regions and loss contours.,False,True,True,3,True,True,1843,True,False,True,OK,True,RegularizationComparisonLabeled,,yes
+100,True,True,,"Visualize a simple feedforward neural network: nodes arranged in layers, connections between layers, and an animation showing signals propagating forward.",False,True,True,2,True,True,1946,True,False,True,OK,True,SimpleFeedforwardNetwork,,yes
+101,True,True,,"Visualize gradient descent on a quadratic loss: draw axes and the loss curve, show a red dot representing the parameter that moves via gradient descent, display an enlarged update-rule under the title, center a HUD with the current step, and show small dynamic x and L(x) labels beneath the HUD that update each iteration. Include a tangent line to visualize the gradient.",False,True,True,2,True,True,3349,True,False,True,OK,True,GradientDescentVisualization,,yes
+102,True,True,,"Visualize feature engineering & selection: draw five feature boxes labeled f1–f5, highlight the selected subset, and animate removal of irrelevant features. Ensure labels do not overlap with shapes and use a clear descriptive class name.",False,True,True,2,True,True,1339,True,False,True,OK,True,FeatureSelectionVisualization,,yes
+103,True,True,,"Visualize a decision tree node split: show a root node splitting into two child nodes labeled 'feature ≤ t' and 'feature > t', display sample points in the root and animate them moving to the appropriate child to illustrate partitioning.",False,True,True,2,True,True,2131,True,False,True,OK,True,TreeSplitVisualization,,yes
+104,True,True,,"Visualize ensemble learning: display multiple weak learners labeled L1–L5 feeding their predictions into a combined aggregator to produce a stronger output. Show learners as boxes, arrows leading to an aggregation box, and clear titles and labels.",False,True,True,2,True,True,1597,True,False,True,OK,True,EnsembleMethodsVisualization,,yes
+105,True,True,,"Visualize a Gaussian mixture model: plot two Gaussian curves representing component distributions and show their combined mixture distribution curve. Label each Gaussian with its mean and variance, and use distinct colors for clarity.",False,True,True,2,True,True,1264,True,False,True,OK,True,GaussianMixtureVisualization,,yes
+106,True,True,,Visualize k-means clustering: display a scatter of data points and two centroids that iteratively move toward cluster means. Color points based on cluster assignment and show centroid updates.,False,True,True,2,True,True,1698,True,False,True,OK,True,KMeansClusteringVisualization,,yes
+107,True,True,,"Visualize k-fold cross-validation and hyperparameter tuning: show k fold boxes labeled Fold 1…k, animate each fold being used as the validation set in turn, then display several hyperparameter candidates with their validation scores and highlight the best hyperparameter.",False,True,True,2,True,True,2658,True,False,True,OK,True,CrossValidationVisualization,,yes
+108,True,True,,Visualize evaluation metrics beyond accuracy: show precision and recall side by side with labeled boxes representing predicted and actual positives. Animate true positives and false positives/negatives as colored dots and display the formula for each metric.,False,True,True,2,True,True,2222,True,False,True,OK,True,PrecisionRecallVisualization,,yes
+109,True,True,,"Visualize a Support Vector Machine: show two sets of points for two classes separated by a decision boundary, highlight the margin boundaries, and mark support vectors that define the optimal margin.",False,True,True,2,True,True,1771,True,False,True,OK,True,SVMVisualization,,yes
+110,True,True,,Visualize a simple Bayesian network: show nodes representing random variables connected by directed edges indicating dependencies. Animate information flow along edges to illustrate probabilistic inference.,False,True,True,2,True,True,1813,True,False,True,OK,True,GraphicalModelsVisualization,,yes
+111,True,True,,"Visualize sequential models (HMM-style): show three hidden states connected by directed transitions, display a short sequence of observation boxes, and animate a token moving through states to illustrate transitions and emissions.",False,True,True,2,True,True,2253,True,False,True,OK,True,SequentialModelsVisualization,,yes

@@ -1,0 +1,29 @@
+﻿# Core scientific stack
+numpy
+pandas
+matplotlib
+
+# Dataset + evaluation handling
+datasets
+evaluate
+jsonlines
+
+# Hugging Face Transformers ecosystem
+transformers
+accelerate
+bitsandbytes
+peft
+torch
+# Jupyter & Notebook environment
+notebook
+jupyter
+ipykernel
+
+# Utilities
+tqdm
+regex
+scikit-learn
+
+# Optional: code formatting & linting
+black
+flake8
